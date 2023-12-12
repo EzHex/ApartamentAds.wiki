@@ -9,5 +9,11 @@ Vartotojas, norėdamas naudotis platformą turės prisiregistruoti. Registruotas
 ## Hierarchija
 `Butas -> Kambarys -> Daiktas -> Komentaras`
 
+## Paleidimas debesyje
+![azure_dep](https://github.com/EzHex/ApartamentAds/assets/43886777/ebc1f733-934d-46d6-91d2-f45e7ca32704)
+
+## Puslapis
+![wireframe](https://github.com/EzHex/ApartamentAds/assets/43886777/f9557b5a-52a3-4d59-82a2-0d78cfd6adc0)
+
 ## Išvados
 Projektas sėkmingai pavyko. Visos užsibrėžtos sąsajos realizuotos. API sėkmingai kalba su konteineryje patalpinta duomenų baze. Kliento pasiekiamas puslapis sėkmingai naudojasi API.
