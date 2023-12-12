@@ -6,6 +6,9 @@
 >{{server}}/api/ads
 >```
 
+### Response codes
+>200 Success
+
 ## End-point: Create ad
 ### Method: POST
 >```
@@ -28,6 +31,12 @@
 |---|---|---|
 |token|{{user2}}|string|
 
+### Response codes
+
+>200 Success
+
+>404 Not found
+
 ## End-point: Get ad
 ### Method: GET
 >```
@@ -45,6 +54,12 @@
 |---|---|---|
 |token|{{user1}}|string|
 
+### Response codes
+
+>200 Success
+
+>404 Not found
+
 ## End-point: Delete ad
 ### Method: DELETE
 >```
@@ -55,6 +70,16 @@
 |Param|value|Type|
 |---|---|---|
 |token|{{user2}}|string|
+
+### Response codes
+
+>204 No content
+
+>401 Unauthorized
+
+>403 Forbid
+
+>404 Not found
 
 ## End-point: Ad exists
 ### Method: POST
@@ -74,3 +99,9 @@
 |Param|value|Type|
 |---|---|---|
 |token|{{user1}}|string|
+
+### Response codes
+
+>200 Success
+
+>404 Not found

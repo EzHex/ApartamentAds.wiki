@@ -11,6 +11,13 @@
 |---|---|---|
 |token|{{user1}}|string|
 
+### Response codes
+>200 Success
+
+>401 Unauthorized
+
+>403 Forbid
+
 ## End-point: Create apartment
 ### Method: POST
 >```
@@ -34,6 +41,13 @@
 |---|---|---|
 |token|{{user1}}|string|
 
+### Response codes
+>201 Created
+
+>401 Unauthorized
+
+>422 Unprocessable Entity
+
 ## End-point: Get apartment
 ### Method: GET
 >```
@@ -44,6 +58,15 @@
 |Param|value|Type|
 |---|---|---|
 |token|{{user2}}|string|
+
+### Response codes
+>200 Success
+
+>401 Unauthorized
+
+>403 Forbid
+
+>404 Not found
 
 ## End-point: Update apartament
 ### Method: PUT
@@ -64,6 +87,17 @@
 |---|---|---|
 |token|{{user1}}|string|
 
+### Response codes
+>200 Success
+
+>401 Unauthorized
+
+>403 Forbid
+
+>404 Not found
+
+>422 Unprocessable Entity
+
 ## End-point: Delete apartment
 ### Method: DELETE
 >```
@@ -75,3 +109,11 @@
 |---|---|---|
 |token|{{user1}}|string|
 
+### Response codes
+>204 No content
+
+>401 Unauthorized
+
+>403 Forbid
+
+>404 Not found

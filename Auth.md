@@ -15,6 +15,12 @@
 }
 ```
 
+### Response codes
+
+>201 Created
+
+>400 Bad request
+
 ## End-point: Login
 ### Method: POST
 >```
@@ -28,3 +34,9 @@
     "password": "VeryStrongPassword1!"
 }
 ```
+
+### Response codes
+
+>201 Created
+
+>400 Bad request
