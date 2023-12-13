@@ -12,8 +12,16 @@ Vartotojas, norėdamas naudotis platformą turės prisiregistruoti. Registruotas
 ## Paleidimas debesyje
 ![azure_dep](https://github.com/EzHex/ApartamentAds/assets/43886777/ebc1f733-934d-46d6-91d2-f45e7ca32704)
 
-## Puslapis
-![wireframe](https://github.com/EzHex/ApartamentAds/assets/43886777/f9557b5a-52a3-4d59-82a2-0d78cfd6adc0)
+## Puslapiai (UX)
+![Home](https://github.com/EzHex/ApartamentAds/assets/43886777/27af6fdd-9da2-4804-9b88-8f4b2ac823fd)
+
+![Ads](https://github.com/EzHex/ApartamentAds/assets/43886777/36d6f576-3c09-422a-90a8-09651de5cbf8)
+
+![Apartments](https://github.com/EzHex/ApartamentAds/assets/43886777/7e5b2562-d57a-4c6a-9b6d-dff5c57ea455)
+
+![ViewApartmentRoom](https://github.com/EzHex/ApartamentAds/assets/43886777/ad110226-1a0b-4cd9-9b34-eee10a6ff8aa)
+
+![ViewObjectComments](https://github.com/EzHex/ApartamentAds/assets/43886777/3ff00ab2-329c-49c3-a7ba-f87e1192c58b)
 
 ## Išvados
 Projektas sėkmingai pavyko. Visos užsibrėžtos sąsajos realizuotos. API sėkmingai kalba su konteineryje patalpinta duomenų baze. Kliento pasiekiamas puslapis sėkmingai naudojasi API.
